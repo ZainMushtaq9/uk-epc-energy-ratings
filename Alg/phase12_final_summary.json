@@ -1,0 +1,113 @@
+{
+  "headline_model": "XGBoost",
+  "test_accuracy": 0.7296,
+  "test_balanced_accuracy": 0.6311,
+  "test_macro_f1": 0.5821,
+  "cv_accuracy_mean": 0.7606,
+  "cv_accuracy_std": 0.006,
+  "cv_macro_f1_mean": 0.5683,
+  "cv_macro_f1_std": 0.0108,
+  "runner_up_lightgbm_test": {
+    "accuracy": 0.7439,
+    "balanced_accuracy": 0.5987,
+    "macro_f1": 0.5862
+  },
+  "seed5_xgb_mean_acc": 0.7289,
+  "seed5_xgb_mean_macro_f1": 0.5787,
+  "drift_penalty_accuracy": 0.0124,
+  "drift_penalty_macro_f1": 0.0184,
+  "far_jumps_xgb": 1841,
+  "far_pct_xgb": 2.58,
+  "within_pm1_xgb": 0.9742,
+  "mees_geC": {
+    "acc": 0.8696,
+    "bacc": 0.8652,
+    "macro_f1": 0.8622,
+    "f1_fail": 0.8302,
+    "precision_fail": 0.814,
+    "recall_fail": 0.847,
+    "cm_pass_fail": [
+      [
+        39246,
+        5187
+      ],
+      [
+        4099,
+        22700
+      ]
+    ],
+    "n_fail_true": 26799,
+    "majority_baseline_acc": 0.6238
+  },
+  "mees_geE_f1_fail": 0.5968,
+  "ordinal_regressor": {
+    "acc": 0.7307,
+    "bacc": 0.606,
+    "macro_f1": 0.5822,
+    "n_correct": 52050,
+    "far": 1132,
+    "far_pct_test": 1.59,
+    "within_pm1_acc": 0.9841,
+    "over_predict": 10651,
+    "under_predict": 8531
+  },
+  "calibration": {
+    "xgb_brier": 0.3748,
+    "xgb_ece": 0.0231,
+    "lgb_brier": 0.3571,
+    "lgb_ece": 0.0148,
+    "temp_best_2024": 0.8999999999999999,
+    "logloss_2025_raw": 0.6992,
+    "logloss_2025_calibrated": 0.6971
+  },
+  "bootstrap": {
+    "acc_2024": {
+      "mean": 0.7446,
+      "lo": 0.74,
+      "hi": 0.749
+    },
+    "acc_2025": {
+      "mean": 0.7158,
+      "lo": 0.7116,
+      "hi": 0.7206
+    },
+    "mf1_2024": {
+      "mean": 0.5924,
+      "lo": 0.5788,
+      "hi": 0.6058
+    },
+    "mf1_2025": {
+      "mean": 0.5693,
+      "lo": 0.5574,
+      "hi": 0.5813
+    },
+    "fuel_gap": {
+      "mean": 0.4437,
+      "lo": 0.4166,
+      "hi": 0.4772
+    },
+    "age_gap": {
+      "mean": 0.1706,
+      "lo": 0.1548,
+      "hi": 0.1866
+    },
+    "report_gap": {
+      "mean": 0.096,
+      "lo": 0.0853,
+      "hi": 0.1073
+    },
+    "mees_f1fail": {
+      "mean": 0.8303,
+      "lo": 0.8268,
+      "hi": 0.8335
+    },
+    "far_pct": {
+      "mean": 2.5843,
+      "lo": 2.468,
+      "hi": 2.7038
+    }
+  },
+  "grouped_split": "NOT POSSIBLE - no UPRN or geography field in the file",
+  "submission_status": "NOT SUBMITTED",
+  "runtime_seconds": 2371.5
+}
