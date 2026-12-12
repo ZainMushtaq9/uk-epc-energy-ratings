@@ -89,3 +89,9 @@ Three simulated reviewers, consolidated verdict **MAJOR REVISION** — R1 Method
 1. Original data and notebooks are under `~/workspace/kaggle-original/73-uk-epc/` (24 files pre-run) — never modified; pre-run md5 identical — see `phase12_verification_log.md` and `Verification_Checklist.md` §5.
 2. Open `73-final.ipynb` and run all cells in a clean kernel (`~/workspace/venv_nb/bin/python`: Python 3.12.3, pandas 3.1.1, NumPy 2.5.5, scikit-learn 1.9.1; ~40 min on the audit machine, delivered run 2,371.5 s). The notebook reads the original data read-only (via a `building_energy_efficiency.csv` symlink in the run directory) and writes only into its own run directory.
 3. The paper is generated from `working/73/final/build_paper73.py` (python-docx + WeasyPrint 70.0) from `REPORT-corrected.md` + the executed final notebook; the DOCX/PDF in this folder are the Phase 22 outputs, not re-rendered here.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
